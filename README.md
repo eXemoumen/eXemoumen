@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:161b22,80:21262d,100:58a6ff&height=220&section=header&text=Momen%20(Moz)&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Systems%20%26%20Web%20Engineer&descSize=18&descAlignY=60&descColor=8b949e&animation=fadeIn" alt="Header Banner" />
+
 
 <!-- Typing Effect -->
 <a href="https://github.com/eXemoumen">
@@ -30,7 +29,7 @@ developer:
   core_stack: [TypeScript, Next.js, React, Rust, Tauri, Supabase, Python]
   interests: [Modern Web Apps, Native Desktop Software, Cloud Architecture, UI/UX Design]
   currently_building:
-    project: CoachDZ
+    project: CoachDZ / fmc app / privateschool crm
     description: All-in-one platform for fitness and nutrition coaching
   philosophy: "Clean code, modular architecture, and exceptional user experience."
 ```
@@ -94,9 +93,7 @@ developer:
 
 <div align="center">
 
-<a href="https://github.com/eXemoumen/coachdz">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=eXemoumen&repo=coachdz&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="coachdz" />
-</a>
+
 <a href="https://github.com/eXemoumen/SITEIQ1.0">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=eXemoumen&repo=SITEIQ1.0&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="SITEIQ1.0" />
 </a>
@@ -114,9 +111,7 @@ developer:
 
 ### 📈 Activity & Contribution Overview
 
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=eXemoumen&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area_color=161b22&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
-</div>
+
 
 <br/>
 
