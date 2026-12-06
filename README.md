@@ -4,15 +4,15 @@
 
 <!-- Typing Effect -->
 <a href="https://github.com/eXemoumen">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=75&lines=%F0%9F%9A%80+Full-Stack+Developer+%E2%80%94+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;%E2%9A%A1+Building+high-performance+Desktop+apps+with+Rust+%26+Tauri;%F0%9F%9B%A0%EF%B8%8F+Designing+scalable+backends+with+Node.js+%26+Supabase;%F0%9F%92%A1+Architecting+CoachDZ+%26+modern+web+platforms" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=75&lines=%F0%9F%9A%80+Full-Stack+Developer+%E2%80%94+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;%E2%9A%A1+Building+high-performance+Desktop+apps+with+Rust+%26+Tauri;%F0%9F%9B%A0%EF%B8%8F+Designing+scalable+backends+with+Node.js+%26+Supabase;%F0%9F%92%A1+Architecting+CoachDZ+%26+modern+web+platforms" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Status Badges -->
 [![Location](https://img.shields.io/badge/Location-Algeria%20🇩🇿-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff)](https://github.com/eXemoumen)
-[![Status](https://img.shields.io/badge/Currently%20Building-CoachDZ-0d1117?style=for-the-badge&logo=rocket&logoColor=58a6ff)](https://github.com/eXemoumen/coachdz)
-[![Experience](https://img.shields.io/badge/Open%20To-Collaborations-0d1117?style=for-the-badge&logo=handshake&logoColor=58a6ff)](mailto:YOUR-EMAIL@gmail.com)
+![Status](https://img.shields.io/badge/Currently%20Building-CoachDZ-0d1117?style=for-the-badge&logo=rocket&logoColor=58a6ff)
+![Open To](https://img.shields.io/badge/Open%20To-Collaborations-0d1117?style=for-the-badge&logo=handshake&logoColor=58a6ff)
 
 </div>
 
@@ -29,8 +29,9 @@ developer:
   core_stack: [TypeScript, Next.js, React, Rust, Tauri, Supabase, Python]
   interests: [Modern Web Apps, Native Desktop Software, Cloud Architecture, UI/UX Design]
   currently_building:
-    project: CoachDZ / fmc app / privateschool crm
-    description: All-in-one platform for fitness and nutrition coaching
+    - CoachDZ: All-in-one platform for fitness and nutrition coaching
+    - FMC App: Medical QCM practice and exam simulations for med students
+    - Private School CRM: Management platform for private schools
   philosophy: "Clean code, modular architecture, and exceptional user experience."
 ```
 
@@ -72,18 +73,12 @@ developer:
 
 <div align="center">
 
-  <!-- Main GitHub Stats -->
-  <img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api?username=eXemoumen&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&count_private=true" alt="eXemoumen GitHub Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eXemoumen&theme=github_dark" alt="GitHub Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eXemoumen&theme=github_dark" alt="Most Commit Language" />
 
-  <!-- Top Languages -->
-  <img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=eXemoumen&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
+  <br/><br/>
 
-</div>
-
-<div align="center" style="margin-top: 10px;">
-
-  <!-- Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=eXemoumen&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=eXemoumen&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 
 </div>
 
@@ -93,17 +88,11 @@ developer:
 
 <div align="center">
 
-
-<a href="https://github.com/eXemoumen/SITEIQ1.0">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=eXemoumen&repo=SITEIQ1.0&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="SITEIQ1.0" />
-</a>
-<br/>
-<a href="https://github.com/eXemoumen/GYM">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=eXemoumen&repo=GYM&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GYM" />
-</a>
-<a href="https://github.com/eXemoumen/dailycheckup">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=eXemoumen&repo=dailycheckup&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="dailycheckup" />
-</a>
+| Project | Stack |
+| :-- | :-- |
+| [**SITEIQ1.0**](https://github.com/eXemoumen/SITEIQ1.0) | JavaScript · HTML · CSS |
+| [**GYM**](https://github.com/eXemoumen/GYM) | TypeScript · Next.js |
+| [**dailycheckup**](https://github.com/eXemoumen/dailycheckup) | TypeScript · Next.js |
 
 </div>
 
@@ -111,26 +100,11 @@ developer:
 
 ### 📈 Activity & Contribution Overview
 
-
-
-<br/>
-
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eXemoumen&theme=github_dark" alt="Profile Summary Details" />
 </div>
 
 ---
-
-### 📬 Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO.com)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/YOUR-DISCORD-ID)
-
-</div>
 
 <br/>
 
